@@ -21,4 +21,4 @@ def download_from_drive(filename, file_id):
     if os.path.exists(dest):
         print(f"✅ {filename} ya existe, no se descarga.")
         return
-    url = f"ht
+    url = "https://drive.google.com/uc?export=download&id=" + file_id + "&confirm=t"
