@@ -1,0 +1,40 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Variables de entorno — NUNCA subir a GitHub
+.env
+.env.local
+.env.*.local
+
+# Archivos grandes del backend — descargar desde Kaggle
+backend/movies_metadata.csv
+backend/keywords.csv
+backend/recommender_kaggle_artifacts.joblib
+
+# Python compiled
+*.pyc
+__pycache__/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
