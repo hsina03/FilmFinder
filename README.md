@@ -5,7 +5,6 @@
 A full-stack movie recommendation system with a classic cinema UI.
 Powered by a real machine learning pipeline — not a static database, not a simple API call.
 
-**Live demo →** `[your-url.vercel.app]` *(update after deploy)*
 
 ---
 
